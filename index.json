@@ -235,13 +235,26 @@
       "description": "Floating previous/next mention controls with optional composer focus.",
       "author": "Quick Mention Community",
       "channels": {
-        "latest": "0.1.0"
+        "latest": "0.1.1"
       },
       "versions": {
         "0.1.0": {
           "url": "https://waxy501.github.io/new-mention/pool/quick-mention@0.1.0.zip",
           "sha256": "8c8a66222ac0d0e9921ce914baf94faa0cd79a62c1be231a83fbdf2937705939",
           "size": 2266,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1"
+            },
+            "discord": {
+              "version": ">=356.11"
+            }
+          }
+        },
+        "0.1.1": {
+          "url": "https://waxy501.github.io/new-mention/pool/quick-mention@0.1.1.zip",
+          "sha256": "d68d0bb26fc8471abca25fd2686a4337fec57260671e8c3ffbf0c840abb8fe9f",
+          "size": 2265,
           "dependencies": {
             "revenge.api": {
               "version": ">=1"
