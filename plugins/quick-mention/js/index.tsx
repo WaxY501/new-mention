@@ -1,4 +1,3 @@
-import { plugin } from '@revenge-mod/plugins'
 import { getModules } from '@revenge-mod/modules/finders'
 import { withName, withProps } from '@revenge-mod/modules/finders/filters'
 import { afterJSX } from '@revenge-mod/react/jsx-runtime'
