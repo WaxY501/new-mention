@@ -1,0 +1,257 @@
+{
+  "format": 1,
+  "name": "My Plugin Repository",
+  "description": "Example plugin repository from the Revenge plugin template.",
+  "plugins": {
+    "com.example.always-errors": {
+      "name": "Always Errors",
+      "description": "A plugin that always throws errors.",
+      "author": "Your Name <643945264868098049> (https://discord.com \"Website\")",
+      "icon": "CircleErrorIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.always-errors@1.0.0.zip",
+          "sha256": "00b98144e95dabab45cad2b6e161e561f9594d83895cce431c33f6cdb17340f1",
+          "size": 599,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.dependent": {
+      "name": "Example Dependent",
+      "description": "Depends on Example Library. Also installs the library.",
+      "author": "Your Name <643945264868098049> (https://discord.com \"Website\")",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.dependent@1.0.0.zip",
+          "sha256": "fb049fc194852169f231ac3a7e55f6b2d5a58e0e4df77b14d6deb14ece9c55ee",
+          "size": 641,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "com.example.library": {
+              "version": ">=1 <2"
+            }
+          }
+        }
+      }
+    },
+    "com.example.emojis": {
+      "name": "Example Emojis",
+      "description": "Example emoji packs for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.emojis@1.0.0.zip",
+          "sha256": "08463c03d60a06a0a5a94f43de3f040deab3a9c4f4cf1ad53243a1529731fa28",
+          "size": 7335,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.fonts": {
+      "name": "Example Fonts",
+      "description": "Example font packs for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.fonts@1.0.0.zip",
+          "sha256": "7e9a3e058d1040229cae55d10599570187f4160aa68006ded9927ed443ccc59f",
+          "size": 2424638,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.icons": {
+      "name": "Example Icons",
+      "description": "Example icon packs for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.1.0"
+      },
+      "versions": {
+        "1.1.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.icons@1.1.0.zip",
+          "sha256": "57a21a7df87c28d6cd6f4082c3d5969d3081c49f37871fe07bbbe743df58dd35",
+          "size": 6811,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.js-plugin": {
+      "name": "JS Plugin",
+      "description": "A JS-only example plugin without any native code.",
+      "author": "Your Name <643945264868098049> (https://discord.com \"Website\")",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.js-plugin@1.0.0.zip",
+          "sha256": "c5ccc377835675e559e38aece21e065895ca04c835d48e8ec5d0ca295e387124",
+          "size": 611,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.library": {
+      "name": "Example Library",
+      "description": "A plugin other plugins can depend on. See Example Dependent.",
+      "author": "Your Name <643945264868098049> (https://discord.com \"Website\")",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.library@1.0.0.zip",
+          "sha256": "a49f7e83acae73ebe94d3f71ebed28d680a44799d8299da4803117999d59304e",
+          "size": 641,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.plugin": {
+      "name": "Example Plugin",
+      "description": "An example Revenge plugin built from the template.",
+      "author": "Your Name <643945264868098049> (https://discord.com \"Website\")",
+      "contributors": [
+        "Someone Else <669627189624307712> (mailto:support@discord.com)",
+        "Some Other Person"
+      ],
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.plugin@1.0.0.zip",
+          "sha256": "afb037b752661105f50e2aecc27f43a96ff69f0ae5d16ac3059d26e8751651ea",
+          "size": 5761,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.themes": {
+      "name": "Example Themes",
+      "description": "Example themes for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/com.example.themes@1.0.0.zip",
+          "sha256": "fff828ff7a926f27042669d8a3ff33a2a3909dbbe30ff77bffd9650c7ff4ef0f",
+          "size": 91237,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "quick-mention": {
+      "name": "Quick Mention",
+      "description": "Floating previous/next mention controls with optional composer focus.",
+      "author": "Quick Mention Community",
+      "channels": {
+        "latest": "0.1.0"
+      },
+      "versions": {
+        "0.1.0": {
+          "url": "https://waxy501.github.io/new-mention/pool/quick-mention@0.1.0.zip",
+          "sha256": "8c8a66222ac0d0e9921ce914baf94faa0cd79a62c1be231a83fbdf2937705939",
+          "size": 2266,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1"
+            },
+            "discord": {
+              "version": ">=356.11"
+            }
+          }
+        }
+      }
+    }
+  }
+}
